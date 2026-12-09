@@ -88,6 +88,18 @@ ToAttacker = 归一化(攻击者位置 - 受击者位置)，Z = 0
 | 火花和顿帧 | Gameplay Cue |
 | 动画通知 | 保留，改发 Gameplay Event |
 
+## 类型转换
+
+```text
+Is Valid(Hit Actor)
+  有效 → Cast To 目标类
+           成功：用 As 引脚，这还是原来那个对象
+           失败：对象在，类不对
+  无效 → 没有目标
+```
+
+`Hit Actor` 才 Cast 到角色。`Hit Component` 是组件。谁都能挨打时用接口消息，不必 Cast 到每一种蓝图。整数和浮点用 `To Float`，那是新数值，没有失败引脚。
+
 ## 先看这几个，再改数值
 
 1. 按住攻击键是否只进一次 `Started`。

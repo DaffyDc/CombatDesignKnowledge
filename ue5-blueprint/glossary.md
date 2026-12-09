@@ -16,7 +16,7 @@
 | Latent action | 潜在动作 | Delay、Timeline 这类要等一会儿的节点 |
 | Branch | 分支 | 按布尔走两条执行线之一 |
 | Sequence | 序列 | 同一帧按顺序走多条执行线 |
-| Cast To | 转换类型 | 把引用当成更具体的类，失败走失败引脚 |
+| Cast To | 类型转换 | 问对象是不是目标类。成功则同一对象的引脚变具体，见 [类型转换](cast.md) |
 | Blueprint Interface | 蓝图接口 | 只约定函数名，调用方不必认识具体类 |
 | Event Dispatcher | 事件调度器 | 一对多广播 |
 | Custom Event | 自定义事件 | 本图的一个可调用入口，可标网络复制 |
