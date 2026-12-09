@@ -18,7 +18,7 @@
 | [02 读图](02-reading-graphs.md) | 白色执行线、有色数据线、纯节点、编译报错 |
 | [03 战斗要用的数据](03-data.md) | 结构体、数据表、Gameplay Tag、软引用 |
 | [04 执行流、函数、事件、接口](04-flow-and-organization.md) | 窗口、缓冲、解耦该落在函数、事件还是接口上 |
-| [类型转换 Cast](cast.md) | 成功时同一对象的引脚变具体；失败分「类不对」和「引用是空的」 |
+| [类型转换 Cast](cast.md) | 判断的是能不能当作这类，包含子类；成功时才有变具体的引脚 |
 | [05 角色、碰撞、检测](05-character-collision-trace.md) | 胶囊体、通道、扫掠检测、一次挥击只命中一次 |
 | [06 动画与输入](06-animation-and-input.md) | 蒙太奇插槽、通知窗口、Enhanced Input 的五种触发 |
 | [07 一条近战闭环](07-melee-loop.md) | 把前面全部接成可以玩的一刀 |

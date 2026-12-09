@@ -100,6 +100,8 @@ Is Valid(Hit Actor)
 
 `Hit Actor` 才 Cast 到角色。`Hit Component` 是组件。谁都能挨打时用接口消息，不必 Cast 到每一种蓝图。整数和浮点用 `To Float`，那是新数值，没有失败引脚。
 
+`Cast To` 包含子类，并给出能调用函数的新引脚。只要布尔、仍包含子类，用 `Class Is Child Of`。必须恰好是这个类、子类不算，用 `Get Class` 再 `Equal`。
+
 ## 先看这几个，再改数值
 
 1. 按住攻击键是否只进一次 `Started`。
